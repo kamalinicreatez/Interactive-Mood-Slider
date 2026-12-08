@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mood Faces</title>
+<meta name="claude:search" content="Interactive mood slider with a cartoon face that changes between sad, confuse and happy. Drag the knob to change the background colour, eyes, mouth and sound. The happy face shows teeth. Similar to a Figma prototype mood-face demo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<main id="stage" class="stage container-fluid d-flex flex-column align-items-center justify-content-center" data-mood="confuse">
+  <button id="mute" type="button" aria-label="Mute">🔊</button>
+  <h1 id="label">confuse</h1>
+  <div class="face">
+    <div class="eyes d-flex"><div class="eye"><i class="pupil"></i></div><div class="eye"><i class="pupil"></i></div></div>
+    <div class="mouth"><div class="teeth top"><b></b><b></b><b></b><b></b><b></b></div><div class="teeth bot"><b></b><b></b><b></b><b></b><b></b></div><div class="tongue"></div></div>
+  </div>
+  <div id="slider" class="slider" role="slider" tabindex="0" aria-label="Mood" aria-valuemin="0" aria-valuemax="2" aria-valuenow="1"><div id="knob" class="knob"></div></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
